@@ -1,7 +1,4 @@
 WorkSpace — адаптивный сайт коворкинга
-
-Запуск: распакуйте архив и откройте index.html в браузере или через Live Server в VS Code.
-
 Файлы проекта:
 - index.html — структура страницы;
 - style.css — оформление, CSS Grid, Flexbox, Media Queries и режимы предпросмотра;
