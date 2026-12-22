@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WorkSpace — современный коворкинг для работы, встреч и новых идей.">
+  <title>WorkSpace — пространство для работы</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="WorkSpace — на главную">
+      <span class="brand-mark">W</span><span>WorkSpace</span>
+    </a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#plans">Тарифы</a>
+      <a href="#spaces">Рабочие зоны</a>
+      <a href="#meeting-rooms">Переговорные</a>
+      <a href="#schedule">Расписание</a>
+      <a href="#about">О нас</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="view-switch" role="group" aria-label="Переключение представления">
+      <button type="button" class="view-button active" data-view="desktop" aria-pressed="true">Desktop</button>
+      <button type="button" class="view-button" data-view="mobile" aria-pressed="false">Mobile</button>
+    </div>
+    <button class="search-button" aria-label="Поиск" title="Поиск">⌕</button>
+    <a class="button button-dark header-cta" href="#plans">Забронировать</a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">ВАШЕ МЕСТО ДЛЯ НОВЫХ ИДЕЙ</span>
+        <h1>Больше<br>чем просто<br>рабочее место</h1>
+        <p>Современный коворкинг для фрилансеров, команд и компаний. Удобные рабочие зоны, переговорные, мероприятия и комьюнити.</p>
+        <a class="button button-green" href="#plans">Выбрать тариф <span>→</span></a>
+      </div>
+      <div class="hero-photo" role="img" aria-label="Светлый современный офис с рабочими столами"></div>
+      <div class="hero-note">Хорошие<br>идеи начинаются<br>здесь ♡</div>
+    </section>
+
+    <section class="benefits" id="about" aria-label="Преимущества">
+      <div class="benefit"><span class="benefit-icon">⌁</span><div><strong>Быстрый Wi-Fi</strong><small>до 1 Гбит/с</small></div></div>
+      <div class="benefit"><span class="benefit-icon">☕</span><div><strong>Кофе и снеки</strong><small>включены</small></div></div>
+      <div class="benefit"><span class="benefit-icon">♧</span><div><strong>Комьюнити</strong><small>мероприятия каждый месяц</small></div></div>
+    </section>
+
+    <section class="section plans-section" id="plans">
+      <div class="section-heading plans-heading">
+        <h2>Тарифы</h2>
+        <div class="period-switch" role="group" aria-label="Период оплаты">
+          <button data-period="day">День</button><button data-period="week">Неделя</button><button class="active" data-period="month">Месяц</button>
+        </div>
+      </div>
+      <div class="plans-grid">
+        <article class="plan-card"><h3>Старт</h3><p>Для начинающих</p><div class="price" data-day="500 ₽" data-week="2 000 ₽" data-month="3 500 ₽">3 500 ₽ <small>/ мес.</small></div><ul><li>Рабочее место</li><li>Wi-Fi</li><li>Кофе и чай</li></ul><a class="button button-outline" href="#contacts">Выбрать</a></article>
+        <article class="plan-card popular"><span class="popular-tag">Популярный</span><h3>Комфорт</h3><p>Для фрилансеров</p><div class="price" data-day="900 ₽" data-week="3 800 ₽" data-month="6 500 ₽">6 500 ₽ <small>/ мес.</small></div><ul><li>Закреплённое место</li><li>Переговорные (5 ч/мес)</li><li>Печать и сканирование</li><li>Кофе и чай</li></ul><a class="button button-green" href="#contacts">Выбрать</a></article>
+        <article class="plan-card"><h3>Команда</h3><p>Для небольших команд</p><div class="price" data-day="1 800 ₽" data-week="7 000 ₽" data-month="12 000 ₽">12 000 ₽ <small>/ мес.</small></div><ul><li>Отдельный стол</li><li>Переговорные (10 ч/мес)</li><li>Шкаф для хранения</li><li>Поддержка 24/7</li></ul><a class="button button-outline" href="#contacts">Выбрать</a></article>
+        <article class="plan-card"><h3>Бизнес</h3><p>Для компаний</p><div class="price" data-day="—" data-week="—" data-month="25 000 ₽">25 000 ₽ <small>/ мес.</small></div><ul><li>Отдельный кабинет</li><li>Безлимит переговорных</li><li>Юридический адрес</li><li>Индивидуальные условия</li></ul><a class="button button-outline" href="#contacts">Выбрать</a></article>
+      </div>
+    </section>
+
+    <section class="section" id="spaces">
+      <div class="section-heading"><h2>Рабочие зоны</h2></div>
+      <div class="space-grid">
+        <article class="space-card"><img src="Images/hero.webp" alt="Открытая рабочая зона"><div class="card-content"><h3>Открытая зона</h3><p>Удобные рабочие места в общем зале с естественным освещением.</p><strong>от 500 ₽ / день</strong></div></article>
+        <article class="space-card"><img src="Images/lounge.webp" alt="Лаунж-зона"><div class="card-content"><h3>Лаунж-зона</h3><p>Комфортное место для отдыха и неформального общения.</p><strong>Бесплатно</strong></div></article>
+        <article class="space-card"><img src="Images/cab2.webp" alt="Отдельный кабинет"><div class="card-content"><h3>Отдельные кабинеты</h3><p>Приватные офисы для самостоятельной работы и команд.</p><strong>от 15 000 ₽ / месяц</strong></div></article>
+        <article class="space-card"><img src="Images/gib.webp" alt="Гибкие рабочие места"><div class="card-content"><h3>Гибкие места</h3><p>Рабочее место на выбор без постоянного закрепления.</p><strong>от 700 ₽ / день</strong></div></article>
+      </div>
+    </section>
+
+    <section class="section rooms-section" id="meeting-rooms">
+      <div class="section-heading"><h2>Переговорные</h2></div>
+      <div class="space-grid rooms-grid">
+        <article class="space-card"><img src="Images/gib.webp" alt="Переговорная на шесть человек"><div class="card-content"><h3>Переговорная «Идея»</h3><p>До 6 человек · экран, доска и видеосвязь.</p><strong>от 1 500 ₽ / час</strong></div></article>
+        <article class="space-card"><img src="Images/cab2.webp" alt="Большая переговорная"><div class="card-content"><h3>Конференц-зал</h3><p>До 12 человек · презентационное оборудование.</p><strong>от 2 500 ₽ / час</strong></div></article>
+      </div>
+    </section>
+
+    <section class="section schedule-section" id="schedule">
+      <div class="section-heading"><h2>Расписание</h2><span class="schedule-date">Каждый будний день</span></div>
+      <div class="schedule-list">
+        <article class="schedule-item"><time>09:00–10:00</time><div><h3>Утренний кофе</h3><p>Знакомство и свободное общение в лаунж-зоне.</p></div><span class="schedule-type">Комьюнити</span></article>
+        <article class="schedule-item"><time>11:00–13:00</time><div><h3>Тихие часы</h3><p>Время для сосредоточенной индивидуальной работы.</p></div><span class="schedule-type">Работа</span></article>
+        <article class="schedule-item"><time>15:00–16:00</time><div><h3>Открытая консультация</h3><p>Встреча резидентов и обмен профессиональным опытом.</p></div><span class="schedule-type">Встреча</span></article>
+        <article class="schedule-item"><time>18:00–19:00</time><div><h3>Мастер-класс</h3><p>Практические занятия и новые навыки каждую пятницу.</p></div><span class="schedule-type">Событие</span></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark">W</span><span>WorkSpace</span></a><p>Работа. Люди. Возможности.</p></div>
+    <div><h4>Навигация</h4><a href="#plans">Тарифы</a><a href="#spaces">Рабочие зоны</a><a href="#meeting-rooms">Переговорные</a><a href="#schedule">Расписание</a></div>
+    <div><h4>Контакты</h4><p>Москва, ул. Примерная, 123</p><p>Ежедневно: 08:00–22:00</p><a href="tel:+74951234567">+7 (495) 123-45-67</a><a href="mailto:hello@workspace.ru">hello@workspace.ru</a></div>
+    <div><h4>Мы в соцсетях</h4><div class="socials"><a href="#" aria-label="ВКонтакте">ᴠκ</a><a href="#" aria-label="Telegram">➤</a><a href="#" aria-label="YouTube">▶</a><a href="#" aria-label="Instagram">◎</a></div></div>
+  </footer>
+  <div class="copyright">© 2026 WorkSpace. Все права защищены.</div>
+  <script src="script.js"></script>
+</body>
+</html>
