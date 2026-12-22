@@ -85,3 +85,206 @@ body.preview-mobile .footer{grid-template-columns:1fr;padding:20px 14px;gap:14px
  body.preview-desktop .event-card{display:block}body.preview-desktop .event-card img{height:65px}body.preview-desktop .event-info{padding:6px;gap:5px}body.preview-desktop .event-info h3{font-size:8px}
  body.preview-desktop .footer{grid-template-columns:2fr 1fr 1.5fr 1fr;padding:14px 10px;gap:6px}body.preview-desktop .footer>div:not(:first-child){display:block}body.preview-desktop .footer .brand{font-size:12px}body.preview-desktop .footer h4{font-size:8px}body.preview-desktop .footer p,body.preview-desktop .footer a{font-size:7px}
 }
+
+/* Мобильная композиция по референсу */
+@media (max-width: 767px) {
+  .header {
+    justify-content: space-between;
+  }
+  .header .view-switch {
+    display: flex;
+    order: 2;
+    margin-left: auto;
+    flex: 0 0 auto;
+  }
+  .header .menu-toggle {
+    order: 3;
+    margin-left: 8px;
+    flex: 0 0 auto;
+  }
+  .header .brand {
+    order: 1;
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  .hero {
+    min-height: 198px;
+    background: #f7f5ef;
+  }
+  .hero-copy {
+    width: 68%;
+    max-width: 68%;
+    padding: 14px 14px 12px;
+  }
+  .hero h1 {
+    max-width: 250px;
+    font-size: 25px;
+    line-height: 1.02;
+    letter-spacing: -1px;
+    margin: 8px 0 7px;
+  }
+  .hero-copy p {
+    max-width: 230px;
+    font-size: 10px;
+    line-height: 1.35;
+    margin-bottom: 10px;
+  }
+  .hero-copy .button {
+    min-width: 158px;
+    padding: 10px 12px;
+    font-size: 10px;
+  }
+  .hero-photo {
+    position: absolute;
+    left: auto;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 44%;
+    min-height: 100%;
+    background-position: center;
+    background-size: cover;
+  }
+
+  .benefits {
+    padding: 12px 7px;
+    gap: 4px;
+  }
+  .benefit {
+    min-width: 0;
+    flex: 1 1 0;
+    flex-direction: column;
+    gap: 3px;
+    text-align: center;
+  }
+  .benefit-icon { font-size: 22px; }
+  .benefit strong { font-size: 9px; }
+  .benefit small { font-size: 8px; line-height: 1.2; }
+
+  .section { padding: 20px 14px 0; }
+  .space-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
+  }
+  .space-card img { height: 78px; }
+  .space-card .card-content { padding: 7px 6px 8px; }
+  .space-card .card-content h3 { font-size: 9px; line-height: 1.2; }
+  .space-card .card-content p { font-size: 8px; line-height: 1.25; min-height: 0; }
+  .space-card .card-content strong { font-size: 8px; }
+}
+
+/* Тот же вид в ручном режиме предпросмотра Mobile */
+body.preview-mobile .header .view-switch {
+  display: flex;
+  order: 2;
+  margin-left: auto;
+  flex: 0 0 auto;
+}
+body.preview-mobile .header .menu-toggle {
+  order: 3;
+  margin-left: 8px;
+  flex: 0 0 auto;
+}
+body.preview-mobile .header .brand {
+  order: 1;
+  flex: 0 1 auto;
+  min-width: 0;
+}
+body.preview-mobile .hero {
+  min-height: 198px;
+  background: #f7f5ef;
+}
+body.preview-mobile .hero-copy {
+  width: 68%;
+  max-width: 68%;
+  padding: 14px 14px 12px;
+}
+body.preview-mobile .hero h1 {
+  max-width: 250px;
+  font-size: 25px;
+  line-height: 1.02;
+  letter-spacing: -1px;
+  margin: 8px 0 7px;
+}
+body.preview-mobile .hero-copy p {
+  max-width: 230px;
+  font-size: 10px;
+  line-height: 1.35;
+  margin-bottom: 10px;
+}
+body.preview-mobile .hero-copy .button {
+  min-width: 158px;
+  padding: 10px 12px;
+  font-size: 10px;
+}
+body.preview-mobile .hero-photo {
+  left: auto;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 44%;
+  min-height: 100%;
+  background-position: center;
+  background-size: cover;
+}
+body.preview-mobile .benefit {
+  flex-direction: column;
+  gap: 3px;
+  text-align: center;
+}
+body.preview-mobile .space-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+}
+body.preview-mobile .space-card img { height: 78px; }
+body.preview-mobile .space-card .card-content { padding: 7px 6px 8px; }
+body.preview-mobile .space-card .card-content h3 { font-size: 9px; line-height: 1.2; }
+body.preview-mobile .space-card .card-content p { font-size: 8px; line-height: 1.25; min-height: 0; }
+body.preview-mobile .space-card .card-content strong { font-size: 8px; }
+
+/* Мобильный hero: фотография единым фоном, текст поверх мягкого градиента */
+@media (max-width: 767px) {
+  .hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: transparent;
+  }
+  .hero-photo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 100%;
+    background-position: center;
+    background-size: cover;
+  }
+  .hero-copy {
+    position: relative;
+    z-index: 2;
+    background: transparent;
+  }
+}
+
+/* Тот же эффект при ручном переключении в режим Mobile */
+body.preview-mobile .hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: transparent;
+}
+body.preview-mobile .hero-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  background-position: center;
+  background-size: cover;
+}
+body.preview-mobile .hero-copy {
+  position: relative;
+  z-index: 2;
+  background: transparent;
+}
